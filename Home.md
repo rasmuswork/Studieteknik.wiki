@@ -2,7 +2,7 @@
 ### Målpind : Se [målpind](https://github.com/rasmuswork/Studieteknik/wiki/Målpind)
 ### Markdown : [Tutorial](https://www.markdowntutorial.com)
 ### Billeder af de udførte [øvelser](https://github.com/rasmuswork/Studieteknik/wiki/Billeder)
-1. [1](https://github.com/rasmuswork/Studieteknik/wiki/Billeder#billede-1)
+Opgave 1 [1](https://github.com/rasmuswork/Studieteknik/wiki/Billeder#billede-1)
 1. [2](https://github.com/rasmuswork/Studieteknik/wiki/Billeder#billede-2)
 1. [3](https://github.com/rasmuswork/Studieteknik/wiki/Billeder#billede-3)
 1. [4](https://github.com/rasmuswork/Studieteknik/wiki/Billeder#billede-4)
