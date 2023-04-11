@@ -15,5 +15,5 @@
 ![opgave7](https://user-images.githubusercontent.com/58067326/231092181-55a8b9a8-4d25-40f3-bcb4-fcab9bf99d56.png)
 ### Billede 8 - fuldført.
 ![opgave8](https://user-images.githubusercontent.com/58067326/231092120-c8ceb299-27ab-45b6-ae34-086398fb9a5c.png)
-###Kommentar
+### Kommentar
 Jeg havde problemer med at finde titlen på opgave 2, og fandt den derfor umulig. Yderligere går programmet op i at man ikke har nogle ekstra mellemrum nogen steder dette var også et problem.
