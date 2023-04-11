@@ -1,4 +1,12 @@
 # Studieteknik
 ### Målpind : Se [målpind](https://github.com/rasmuswork/Studieteknik/wiki/Målpind)
 ### Markdown : [Tutorial](https://www.markdowntutorial.com)
-### [Billeder af de udførte øvelser](https://github.com/rasmuswork/Studieteknik/wiki/Billeder)
+### Billeder af de udførte [øvelser](https://github.com/rasmuswork/Studieteknik/wiki/Billeder)
+1. [1]()
+1. [2]()
+1. [3]()
+1. [4]()
+1. [5]()
+1. [6]()
+1. [7]()
+1. [8]()
