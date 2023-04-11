@@ -1,0 +1,2 @@
+# Studieteknik
+### Målpind : Se målpind
