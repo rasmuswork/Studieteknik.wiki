@@ -14,6 +14,6 @@
 
 * Opgave [6](https://github.com/rasmuswork/Studieteknik/wiki/Billeder#billede-6)  
 
-* Opgave [7](https://github.com/rasmuswork/Studieteknik/wiki/Billeder#billede-7)  
+* Opgave [7](https://github.com/rasmuswork/Studieteknik/wiki/Billeder#billede-7)  **
 
 * Opgave [8](https://github.com/rasmuswork/Studieteknik/wiki/Billeder#billede-8)  
