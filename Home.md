@@ -18,4 +18,4 @@
 
 * Opgave [8](https://github.com/rasmuswork/Studieteknik/wiki/Billeder#billede-8)  
 
-### Markdown : [Use case diagram](https://github.com/rasmuswork/Studieteknik/wiki/Use-Case)
+### Use Case og Design: [Use case diagram](https://github.com/rasmuswork/Studieteknik/wiki/Use-Case)
