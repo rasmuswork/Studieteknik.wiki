@@ -34,3 +34,43 @@ Success: Aktør får adgang til ønskede værdi.
 Fejl: Aktør får ikke den ønskede værdi eller data er ubrugelig
 
 
+%%{init: {'theme': 'base'}}%%
+---
+title: Use Case Diagram for To-Do List Management with Login Dependency
+---
+actor User
+
+subgraph WebApplication [Web Application]
+    Login(Login)
+    Logout(Logout)
+    ViewToDoList(View To-Do List)
+    AddToDoItem(Add To-Do Item)
+    EditToDoItem(Edit To-Do Item)
+    DeleteToDoItem(Delete To-Do Item)
+    MarkToDoItemCompleted(Mark To-Do Item as Completed)
+    FetchWeatherData(Fetch Weather Data)
+    UpdateSettings(Update Settings)
+    HandleLoginError(Handle Login Error)
+    AddToDoSuccess(Add To-Do Item Success)
+    AddToDoFailure(Add To-Do Item Failure)
+end
+
+User --> Login
+User --> Logout
+User --> ViewToDoList
+User --> FetchWeatherData
+User --> UpdateSettings
+
+Login <--|include| AddToDoItem
+Login <--|include| EditToDoItem
+Login <--|include| DeleteToDoItem
+Login <--|include| MarkToDoItemCompleted
+
+AddToDoItem --> AddToDoSuccess
+AddToDoItem --> AddToDoFailure
+
+AddToDoSuccess --> ViewToDoList
+AddToDoFailure --> ViewToDoList
+
+
+
